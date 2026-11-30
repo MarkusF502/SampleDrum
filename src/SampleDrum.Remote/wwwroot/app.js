@@ -1022,7 +1022,7 @@ function bind() {
 
   ui.pairForm.addEventListener('submit', onPairSubmit);
   ui.pairCode.addEventListener('input', () => {
-    const v = ui.pairCode.value.replace(/\D/g, '').slice(0, 6);
+    const v = ui.pairCode.value.replace(/\D/g, '').slice(0, ui.pairCode.maxLength);
     if (v !== ui.pairCode.value) ui.pairCode.value = v;
   });
   ui.loadingRetry.addEventListener('click', start);
